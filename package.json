@@ -1,0 +1,23 @@
+{
+  "name": "wa-checker-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Checker Bot with Telegram integration",
+  "main": "note.js",
+  "type": "module",
+  "scripts": {
+    "start": "node note.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.7",
+    "node-telegram-bot-api": "^0.61.0",
+    "qrcode": "^1.5.1",
+    "qrcode-terminal": "^0.12.0",
+    "xlsx": "^0.18.5",
+    "csv-parse": "^5.4.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
